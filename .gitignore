@@ -1,3 +1,5 @@
 .DS_Store
 /Output/
 /output/
+*.sqlite
+*.sqlite3

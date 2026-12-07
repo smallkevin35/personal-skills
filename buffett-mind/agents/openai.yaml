@@ -1,0 +1,6 @@
+interface:
+  display_name: "巴菲特思考方式"
+  short_description: "基于 1951–2023 原著全集蒸馏的最终版巴菲特思考框架（变与不变 + 中小资金适配 + 客观反迎合）"
+  default_prompt: "使用 $buffett-mind，以巴菲特最终版思考方式帮我客观分析这个行业、公司或当下市场。"
+policy:
+  allow_implicit_invocation: true
